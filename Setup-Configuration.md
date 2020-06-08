@@ -1,1 +1,1 @@
-# Setup Configuration
+# SetupConfiguration
