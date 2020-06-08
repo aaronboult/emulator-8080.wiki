@@ -2,7 +2,13 @@
 A struct used to manage the audio that should be played through the machine. The volume initializes at 64 (50% of max volume)
 
 # Contents
-- [.close(...)](##.close(...))
+- Methods
+  - [.close](#close)
+  - [.play_track](#play_track)
+  - [.stop_track](#stop_track)
+  - [.volume_up](#volume_up)
+  - [.volume_down](#volume_down)
+  - [.toggle_mute](#toggle_mute)
 
 # Methods
 
